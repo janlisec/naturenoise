@@ -189,3 +189,32 @@ h2.anchored {
   .video-left  { margin-left: 0.5em;  margin-right: auto; }
   .video-right { margin-right: 0.5em; margin-left:  auto; }
 }
+
+/* define picture row */
+.image-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: 100%;
+  gap: 8px;
+}
+
+.image-row > p {
+  display: contents;
+}
+
+.image-row a {
+  display: block;
+  min-width: 0;
+  width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.image-row img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+}

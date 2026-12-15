@@ -34,6 +34,7 @@ format:
     email-obfuscation: javascript
     smooth-scroll: true
     css: styles.css
+    include-after-body: images.html
     toc: false
     metadata:
       pagetitle: "naturenoise"
@@ -42,5 +43,7 @@ format:
       og:image: "https://www.naturenoise.de/images/og-image.jpg"
       og:type: website
       twitter:card: summary_large_image
+
+lightbox: true
 
 editor: visual

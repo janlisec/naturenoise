@@ -6,17 +6,23 @@ title: "Konzerte"
 
 #### 🥳 Seid dabei
 
-- 09.12.2026 IKEA Tempelhof {Julbord, geschlossene Veranstaltung, ab 18:15 Uhr}
-- 13.12.2026 [Weihnachstmarkt Buch](https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/berlin/bucher-weihnachtszauber-561429.html){target="_blank" rel="noopener noreferrer"} (14:30 - 15:30 Uhr)
+- Juni 2027 Freilichtbühne Weissensee {Details später}
+- Oktober 2027 Kulturhaus Lehnitz {Details später}
 
 #### 😭 Leider vorbei
 
+::: {.callout-note collapse="false"}
+### 2026
+
+- 13.12.2026 [Weihnachstmarkt Buch](https://www.alle-weihnachtsmaerkte.de/weihnachtsmaerkte/berlin/bucher-weihnachtszauber-561429.html){target="_blank" rel="noopener noreferrer"} (14:30 - 15:30 Uhr)
+- 09.12.2026 IKEA Tempelhof {Julbord, geschlossene Veranstaltung, ab 18:15 Uhr}
 - 05.07.2026 [Freilichtbühne Weissensee](https://freilichtbuehne-weissensee.de/events/sommerkonzert-naturenoise/){target="_blank" rel="noopener noreferrer"} (unser Sommerkonzert, 17:00-19:00)
 - 28.06.2026 Rosengarten im Bürgerpark Pankow ([12 Bezirke - 12 Konzerte](https://www.chorverband-berlin.de/veranstaltungen/jubilaeum/12-bezirke-12-konzerte/){target="_blank" rel="noopener noreferrer"}, 18:40-19:00) !!!ACHTUNG - Event wurde durch Veranstalter wegen erwarteter Temperaturen \>40°C abgesagt!!!
 - 27.06.2026 Altkünkendorf bei Angermünde ([Weltnaturerbe Buchenwälder](https://welterbe-grumsin.de/2026/04/13/15-jaehriges-jubilaeum-buchenwald-grumsin-in-altkuenkendorf/){target="_blank" rel="noopener noreferrer"}, ab 17:30)
 - 21.06.2026 Museumsinsel Berlin, Treppe James Simon Galerie (Fête de la musique, ca. 18:00 Uhr)
 - 18.04.2026 - {private Veranstaltung}
 - 27.02.2026 – Berlin, ***rk*** - Galerie für zeitgenössische Kunst (Klimasalon)
+:::
 
 ::: {.callout-note collapse="true"}
 ### 2025
