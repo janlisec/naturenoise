@@ -168,26 +168,28 @@ h2.anchored {
 /* define video row */
 /* Container für die zwei Videos */
 .video-row {
-  display: flex;
-  flex-direction: column;       /* mobil: untereinander */
-  align-items: center;          /* mobil: zentriert */
-  gap: 0.5em;                  /* Abstand zwischen den Videos */
-  margin: 1rem 0;
-}
-.video {
-  width: 320px;
-  height: 180px;
+  container-type: inline-size;
+  width: 100%;
 }
 
-/* Ab "breit": nebeneinander; links-/rechtsbündig */
-@media (min-width: 992px) {     /* lg-Breakpoint, passend zu Bootstrap/Quarto */
-  .video-row {
-    flex-direction: row;        /* nebeneinander */
-    align-items: flex-start;    /* an der Oberkante ausrichten */
-    justify-content: space-between; /* eines ganz links, eines ganz rechts */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1em;
+}
+
+.video-grid iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+}
+
+@container (max-width: 600px) {
+  .video-grid {
+    grid-template-columns: 1fr;
   }
-  .video-left  { margin-left: 0.5em;  margin-right: auto; }
-  .video-right { margin-right: 0.5em; margin-left:  auto; }
 }
 
 /* define picture row */
@@ -196,7 +198,8 @@ h2.anchored {
   flex-direction: row;
   flex-wrap: nowrap;
   width: 100%;
-  gap: 8px;
+  gap: 1em;
+  margin-bottom: 1em;
 }
 
 .image-row > p {
